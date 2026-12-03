@@ -17,6 +17,7 @@ if ! test "${PDNS_LOG_LEVEL}"; then export PDNS_LOG_LEVEL=5; fi
 if ! test "${PDNS_LOG_FACILITY}"; then export PDNS_LOG_FACILITY=6; fi
 if ! test "${PDNS_CATALOG_ZONE}"; then export PDNS_CATALOG_ZONE="lst.zz"; fi
 if ! test "${PDNS_AXFR_PERMITTED}"; then export PDNS_AXFR_PERMITTED="127.0.0.0/8"; fi
+if ! test "${BIND_AXFR_PERMITTED}"; then export BIND_AXFR_PERMITTED="127.0.0.0/8"; fi
 
 export BIND_SECONDARY_SERVERS=""
 if test "${DNS_SECONDARY_SERVERS}"
