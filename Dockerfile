@@ -24,7 +24,7 @@ RUN ln -s /dev/shm /var/lib/nginx/tmp
 RUN ln -s /dev/shm /var/log/nginx
 RUN ln -s /dev/shm /run/nginx
 
-COPY htpasswd /etc/nginx/htpasswd
+COPY etc/htpasswd /etc/nginx/htpasswd
 RUN chown -R nginx: /etc/nginx/htpasswd
 
 COPY htdocs /opt/htdocs/
